@@ -1,0 +1,5 @@
+
+<!DOCTYPE html><html><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Circuit Null</title><link rel='stylesheet' href='styles.css'></head>
+<body><div class='app'><header><div><h1>Circuit Null</h1><p class='subtitle'>Rotate nodes to connect power from source to core.</p></div></header>
+<div class='grid cols-2'><div class='card'><div class='stats'><div class='stat'><span>Moves</span><strong id='moves'></strong></div><div class='stat'><span>Status</span><strong id='status'></strong></div></div><div id='board' class='board' style='grid-template-columns:repeat(6,1fr);margin-top:14px'></div><div class='row' style='margin-top:12px'><button id='newGame' class='primary'>New Grid</button></div></div>
+<div class='card'><h2>Notes</h2><p>Goal: make a connected route from top-left source to bottom-right core using straight and corner pieces.</p><div id='log' class='log'></div></div></div></div><script src='script.js'></script></body></html>
